@@ -2,6 +2,9 @@
 Goxel
 =====
 
+**Usar na nuvem:** [Abrir no Codespaces](https://codespaces.new/pycojvr-netizen/goxel)
+· [Instruções em português](GOXEL_NUVEM.md)
+
 Version 0.15.1
 
 By Guillaume Chereau <guillaume@noctua-software.com>
